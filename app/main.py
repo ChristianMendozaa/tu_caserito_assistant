@@ -13,7 +13,7 @@ app = FastAPI(title="Tu Caserito Voice Assistant API")
 # Setup CORS for the Next.js frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "https://tucaserito.vercel.app"],
+    allow_origins=["http://localhost:3000", "https://tucaserito.vercel.app", "https://tucaserito-front.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
