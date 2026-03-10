@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 # Load env variables
 load_dotenv()
 
-from app.routers import session, tools
+from app.routers import session
 
 app = FastAPI(title="Tu Caserito Voice Assistant API")
 
@@ -21,7 +21,6 @@ app.add_middleware(
 
 # Include routers
 app.include_router(session.router)
-app.include_router(tools.router)
 
 @app.get("/")
 def read_root():
